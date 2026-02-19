@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Login/Signup Form</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h2>Login/Signup Form</h2>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Cars</a></li>
+                <li><a href="drag-race.html">view race</a></li>
+                <li><a href="login-signup-form.html">login</a></li>
+            </ul>
+        </nav>
+
+        <form id="my-form" action="">
+            <p>Username</p>
+            <input type="text" id="username" name="username" required>
+            <br>
+            <p>Password</p>
+            <input type="password" id="password" name="pwd" required>
+            <br>
+            <br>
+            <input type="submit" value="Login">
+            <br>
+            <a href="#">Don't have an account? Sign up here</a>
+            <br>
+            <a href="#">Forgot password?</a>
+        </form>
+
+        <script>
+            document.getElementById('my-form').addEventListener('submit', function(event) {
+                event.preventDefault(); // Prevent the form from submitting normally
+                
+                const username = document.getElementById('username').value;
+                const password = document.getElementById('password').value;
+                
+                // Check for specific credentials
+                if (username === 'Bheki123' && password === 'Bradley') {
+                    alert('Login successful! Welcome, ' + username + '.');
+                    // Redirect to the cars page
+                    window.location.href = 'index.html';
+                } else {
+                    alert('Invalid username or password. Please try again.');
+                }
+            });
+        </script>
+
+    </body>
+</html>        
+    
